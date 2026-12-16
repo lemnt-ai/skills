@@ -1,0 +1,45 @@
+{
+  "project": "TBD",
+  "board": "TBD",
+  "revision": "0.1",
+  "current_gate": "G0",
+  "gates": {
+    "G0": {
+      "status": "IN_PROGRESS",
+      "artifact_revision": null,
+      "approval_record": null,
+      "blockers": []
+    },
+    "G1": {
+      "status": "NOT_STARTED",
+      "artifact_revision": null,
+      "approval_record": null,
+      "blockers": []
+    },
+    "G2": {
+      "status": "NOT_STARTED",
+      "artifact_revision": null,
+      "approval_record": null,
+      "blockers": []
+    },
+    "G3": {
+      "status": "NOT_STARTED",
+      "artifact_revision": null,
+      "approval_record": null,
+      "blockers": []
+    },
+    "G4": {
+      "status": "NOT_STARTED",
+      "artifact_revision": null,
+      "approval_record": null,
+      "blockers": []
+    },
+    "G5": {
+      "status": "NOT_STARTED",
+      "artifact_revision": null,
+      "approval_record": null,
+      "blockers": []
+    }
+  },
+  "release_status": "NOT_RELEASED"
+}
